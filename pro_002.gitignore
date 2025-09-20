@@ -1,0 +1,5 @@
+# 新建.gitignore并写入需要忽略的文件/目录
+echo "build/" >> .gitignore
+echo "target/" >> .gitignore
+echo ".DS_Store" >> .gitignore
+echo "*.log" >> .gitignore
